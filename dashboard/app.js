@@ -186,7 +186,7 @@
         <h3 id="mathTitle">The model, with numbers</h3>
         <p class="formula-note">Every figure on the ledger resolves to this same five-part calculation.</p>
         <div class="formula-box">
-          <span class="formula-label">Yieldline-v1 / substituted formula</span>
+          <span class="formula-label">Yieldline-v1.1 / substituted formula</span>
           <div class="formula-general">max(1, round(TVL × base × growth × freshness × chain))</div>
           <div class="formula-substituted">max(1, round(${escapeHtml(preciseUsd.format(row.tvl_usd))} × ${factor(model.base_multiple)} × ${factor(model.growth_mult)} × ${factor(model.freshness_mult)} × ${factor(model.chain_mult)}))</div>
           <strong class="formula-result">= ${escapeHtml(wholeUsd.format(row.implied_value_usd))}</strong>

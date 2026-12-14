@@ -37,7 +37,7 @@ export interface BoardRow extends SnapshotProtocol {
 }
 
 export const HALFLIFE = 540;
-export const MODEL_VERSION = 'yieldline-v1';
+export const MODEL_VERSION = 'yieldline-v1.1';
 export const MODEL = Object.freeze({
   base_multiple: 0.22,
   growth_weight: 0.6,
@@ -147,9 +147,9 @@ function categoryAction(protocol: SnapshotProtocol, chain: string): string {
   const { category, name } = protocol;
   if (/Lending|CDP|Collateral Markets/i.test(category)) {
     return formatStep(
-      '200 USDC plus 3 USD gas',
-      '21 days',
-      `Supply 200 USDC to ${name}'s primary lending market on ${chain}, leave borrowing disabled, and monitor utilization rather than adding leverage.`,
+      `200 USDC supplied plus up to ${gasBudget(chain)} USD gas`,
+      '21 days, with utilization reviews on days 7, 14, and 21',
+      `Supply exactly 200 USDC to ${name}'s primary lending market on ${chain}, leave borrowing disabled, and record utilization at each scheduled review without adding leverage.`,
     );
   }
   if (/Dexs|Liquidity Manager/i.test(category)) {

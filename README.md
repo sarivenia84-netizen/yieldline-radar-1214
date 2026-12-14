@@ -17,15 +17,14 @@ chain     = 1 + 0.05 × min(chain_count, 6)
 implied   = max(1, round(TVL × 0.22 × growth × freshness × chain))
 ```
 
-Unknown listing dates use an `age_days` display value of 365 and the explicit 0.85 freshness factor. Scored rows are sorted by implied value descending, with slug as the deterministic tie-breaker; ranks are then assigned sequentially from 1 to N. The exported model version is `yieldline-v1`.
+Unknown listing dates use an `age_days` display value of 365 and the explicit 0.85 freshness factor. Scored rows are sorted by implied value descending, with slug as the deterministic tie-breaker; ranks are then assigned sequentially from 1 to N. The exported model version is `yieldline-v1.1`.
 
 Every row also contains its multiplier breakdown and five category-and-chain-specific farm steps. Each step states a concrete USD or token cost and an explicit duration. These are bounded research templates, not promises of rewards or financial advice.
 
 ## Differentiation
 
-- **A ledger, not a generic crypto dashboard.** Cream paper, black ink, deep-teal accents, serif display type, monospace figures and broadsheet rules make rankings feel like an annotated research desk.
-- **Visible arithmetic.** The detail file substitutes the selected row’s actual TVL and multipliers into the formula instead of presenting an unexplained score.
-- **A value bridge and an execution plan.** TVL-to-implied context sits beside cost/time-badged actions, monitoring, eligibility checks and an exit review.
+Yieldline Desk pairs a **paper-ledger design**—cream stock, ink-black rules, serif headlines and monospaced figures—with evidence rather than visual theme alone. Its **substituted-formula detail view** inserts the selected protocol’s actual TVL, growth, freshness and chain multipliers into the valuation equation, while the value bridge connects observed TVL to implied value. **Cost-and-duration farm plans** then turn each score into a bounded field test: every numbered action has an explicit USD or token budget, a defined schedule and an exit review.
+
 - **Combined exploration.** Search, category, chain chips and watchlist-only filtering compose with AND semantics. Arrow keys move through the current filtered selection.
 - **Offline and reproducible.** `board.json` and `data.js` come from the same scored rows, and the dashboard consumes only `window.RADAR`.
 
@@ -51,7 +50,7 @@ Open `out/dashboard/index.html` after generation. It loads `out/data.js` through
 
 ## Three screenshots
 
-The three hand-in views are:
+The repository’s `screenshots/` directory contains the three submission files, and the generator copies them unchanged to the matching paths under `out/screenshots/`:
 
 1. **`screenshots/board.png`** — the full ranked ledger with the masthead, filter desk, stats strip and inline implied-value bars.
 2. **`screenshots/detail.png`** — a selected protocol with its substituted formula, TVL-to-implied value bridge and numbered cost/time field plan.
