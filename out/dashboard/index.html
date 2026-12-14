@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Yieldline Desk — Pre-token Radar</title>
+  <link rel="stylesheet" href="app.css">
+  <script src="../data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#board">Skip to the ranked board</a>
+  <header class="masthead">
+    <div class="dateline">
+      <span>Independent token intelligence</span>
+      <span>Issue 01 · Yieldline model v1</span>
+      <span>Sealed snapshot · Offline edition</span>
+    </div>
+    <div class="title-line">
+      <div>
+        <p class="eyebrow">The pre-token intelligence ledger</p>
+        <h1>YIELDLINE <span>— pre-token desk</span></h1>
+        <p class="deck">A transparent valuation board for protocols before the ticker.</p>
+      </div>
+      <div class="edition-mark" aria-hidden="true"><b>YL</b><span>DESK</span></div>
+    </div>
+
+    <section class="controls" aria-label="Board filters">
+      <label class="search-field">
+        <span>Search the ledger</span>
+        <input id="search" type="search" placeholder="Name, slug or category" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="category-field">
+        <span>Category</span>
+        <select id="category"><option value="">All categories</option></select>
+      </label>
+      <label class="watch-control">
+        <input id="watchlist" type="checkbox">
+        <span class="toggle-track" aria-hidden="true"></span>
+        <span>Watchlist only</span>
+      </label>
+    </section>
+    <div class="chain-filter-wrap">
+      <span class="filter-label">Chain desk</span>
+      <div id="chainFilters" class="chain-filters" aria-label="Filter by chain"></div>
+    </div>
+
+    <section class="stats-strip" aria-label="Filtered board statistics">
+      <div><span>Protocols on desk</span><strong id="statCount">—</strong></div>
+      <div><span>Median implied value</span><strong id="statMedian">—</strong></div>
+      <div><span>Leading chain</span><strong id="statChain">—</strong></div>
+      <div class="stats-note"><span>Signal, not a token price</span><strong>Research / 01</strong></div>
+    </section>
+  </header>
+
+  <main class="desk">
+    <section id="board" class="board-panel" aria-labelledby="boardTitle">
+      <div class="section-heading">
+        <div>
+          <p class="section-number">Section A / Ranked intelligence</p>
+          <h2 id="boardTitle">The implied-value ledger</h2>
+        </div>
+        <p id="resultLabel" class="result-label">Loading the desk…</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption class="sr-only">Pre-token protocols ranked by implied value</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="rank-col">No.</th>
+              <th scope="col">Protocol / chains</th>
+              <th scope="col">Desk</th>
+              <th scope="col" class="numeric">TVL</th>
+              <th scope="col" class="numeric">7 day</th>
+              <th scope="col" class="value-col">Implied value</th>
+            </tr>
+          </thead>
+          <tbody id="boardBody"></tbody>
+        </table>
+        <p id="emptyState" class="empty-state" hidden>No protocols match this combination. Clear a filter to reopen the ledger.</p>
+      </div>
+      <footer class="board-footer">
+        <span>↑ ↓ move selection</span>
+        <span>Click a row for the full model</span>
+        <span>Values in USD</span>
+      </footer>
+    </section>
+
+    <aside class="detail-panel" aria-labelledby="detailTitle">
+      <div class="detail-heading">
+        <p class="section-number">Section B / Protocol file</p>
+        <span class="file-status">Selected brief</span>
+      </div>
+      <div id="detailContent" class="detail-content" aria-live="polite">
+        <h2 id="detailTitle">Select a ledger entry</h2>
+        <p class="detail-empty">The protocol’s valuation math, chain footprint and time-boxed farm plan will appear here.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="colophon">
+    <span>Yieldline Desk · Transparent heuristics, concrete research plans.</span>
+    <span>Implied value is a comparative model output, not financial advice.</span>
+  </footer>
+</body>
+</html>
