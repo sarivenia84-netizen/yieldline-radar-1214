@@ -57,3 +57,11 @@ The repository’s `screenshots/` directory contains the three submission files,
 3. **`screenshots/filtered.png`** — a combined search/category/chain or watchlist-filtered view demonstrating that the board, statistics and selection update together.
 
 Capture them at a desktop viewport so the 60/40 board-and-detail composition is visible.
+
+## Make.fun
+
+Entered in [token-radar-01](https://make.fun/bounty/token-radar-01).
+
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/sarivenia84-netizen/yieldline-radar-1214/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard)
+[![reward](https://make.fun/badge/token-radar-01/sarivenia84-netizen/yieldline-radar-1214/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
